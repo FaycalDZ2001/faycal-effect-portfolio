@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/style.css
+!/script.js
+!/images/
+!/images/about.jpg
+!/images/bell.jpg
+!/images/cover.jpg
+!/images/football.jpg
+!/images/letter.jpg
+!/images/otrain.jpg
+!/images/youtube.jpg
+!/documents/
+!/documents/Faycal_Bouaziz_Resume.pdf
